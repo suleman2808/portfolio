@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-gold: #f59e0b;
+  --color-brand-amber: #d97706;
+  --color-bg-black: #0a0a0a;
+  --color-card-gray: #111111;
+  --color-card-gray-hover: #1a1a1a;
+  
+  --font-inter: var(--font-inter), sans-serif;
+  --font-outfit: var(--font-outfit), sans-serif;
+
+  --animate-pulse-glow: pulseGlow 2s ease-in-out infinite;
+  
+  @keyframes pulseGlow {
+    0%, 100% { opacity: 1; filter: drop-shadow(0 0 10px #f59e0b); }
+    50% { opacity: .7; filter: drop-shadow(0 0 20px #d97706); }
+  }
+}
+
+:root {
+  background-color: var(--color-bg-black);
+  color: #ffffff;
+}
+
+body {
+  font-family: var(--font-inter);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--color-bg-black);
+  color: #ffffff;
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-black);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-card-gray-hover);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-gold);
+}
+
+/* Base utility for gradient text */
+.text-gradient {
+  background-image: linear-gradient(to right, var(--color-brand-gold), var(--color-brand-amber));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
